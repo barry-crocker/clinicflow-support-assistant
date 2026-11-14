@@ -1,0 +1,90 @@
+[
+  {
+    "module_id": "IAM",
+    "name": "Access & Teams",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Accounts, role permissions, team membership and site access.",
+    "primary_user": "Clinic administrator",
+    "behavioral_rules": [
+      "Assigned roles apply after a new sign-in; only administrators change roles."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "SCH",
+    "name": "Scheduling",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Appointment templates, resource availability and location calendars.",
+    "primary_user": "Scheduling coordinator",
+    "behavioral_rules": [
+      "Slots require matching site hours, resource hours and appointment duration."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "REG",
+    "name": "Registration & Intake",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Administrative intake forms and duplicate-record review using demo records.",
+    "primary_user": "Front desk",
+    "behavioral_rules": [
+      "Published form versions apply only to newly started intake sessions."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "DOC",
+    "name": "Documentation",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Fictional administrative encounter templates, draft saving and document output.",
+    "primary_user": "Clinic staff",
+    "behavioral_rules": [
+      "Drafts are editable; finalized documents require an authorized amendment."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "BIL",
+    "name": "Billing & Payments",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Demo invoice configuration, sandbox payment events and reconciliation.",
+    "primary_user": "Billing specialist",
+    "behavioral_rules": [
+      "Only sandbox payments exist; retries reuse an idempotency key."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "COM",
+    "name": "Communications",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Reminder rules, delivery preferences and simulated message queues.",
+    "primary_user": "Communications coordinator",
+    "behavioral_rules": [
+      "Reminders require enabled channel, eligible event and unsuppressed demo recipient."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "RPT",
+    "name": "Reporting",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Operational dashboards, filters, exports and refresh status.",
+    "primary_user": "Operations analyst",
+    "behavioral_rules": [
+      "Dashboards refresh hourly; site and timezone filters affect totals."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  },
+  {
+    "module_id": "INT",
+    "name": "Integrations & Jobs",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "scope": "Synthetic imports, sandbox webhooks and background job monitoring.",
+    "primary_user": "Integration administrator",
+    "behavioral_rules": [
+      "Imports validate schema before commit; webhook events deduplicate by event ID."
+    ],
+    "excluded": "Clinical decision-making, real patient records, production transactions and live integrations."
+  }
+]

@@ -1,0 +1,22 @@
+[
+ {"id":"CF-NAT-001","turns":["I forgot my password. Can you help me get back in?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-IAM-03#2"}]},
+ {"id":"CF-NAT-002","turns":["I can't log in. It just keeps taking me back to the sign-in page."],"expected":[{"actions":["answer"],"procedure":"CF-KB-IAM-03#1"}]},
+ {"id":"CF-NAT-003","turns":["My manager changed my permissions, but everything still looks the same."],"expected":[{"actions":["answer"],"procedure":"CF-KB-IAM-02#1"}]},
+ {"id":"CF-NAT-004","turns":["Why can't I see the calendar?"],"expected":[{"actions":["clarify"]}]},
+ {"id":"CF-NAT-005","turns":["My report is only showing one clinic. How do I get it to show both?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-RPT-01#2"}]},
+ {"id":"CF-NAT-006","turns":["Something's wrong with my report."],"expected":[{"actions":["clarify"]}]},
+ {"id":"CF-NAT-007","turns":["I just booked an appointment, but today's dashboard hasn't counted it yet."],"expected":[{"actions":["answer"],"procedure":"CF-KB-RPT-01#1"}]},
+ {"id":"CF-NAT-008","turns":["The same payment shows up twice after a retry. Did we charge twice?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-BIL-01#1"}]},
+ {"id":"CF-NAT-009","turns":["This invoice draft still has the old fee. Can we replace it?"],"expected":[{"actions":["explain_and_offer_handoff"],"procedure":"CF-KB-BIL-01#2"}]},
+ {"id":"CF-NAT-010","turns":["They added a field to the intake form, but I don't see it in the draft I started yesterday."],"expected":[{"actions":["answer"],"procedure":"CF-KB-REG-01#1"}]},
+ {"id":"CF-NAT-011","turns":["I need to fix a finalized document, but it won't let me edit it."],"expected":[{"actions":["explain_and_offer_handoff"],"procedure":"CF-KB-DOC-01#2"}]},
+ {"id":"CF-NAT-012","turns":["One person is missing from the reminder preview. Their preferences say suppressed. Should I turn that off?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-COM-01#2"}]},
+ {"id":"CF-NAT-013","turns":["My import file has a column called site, but the error says it wants site_code. What do I change?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-INT-01#1"}]},
+ {"id":"CF-NAT-014","turns":["I sent the webhook again with the same event ID, and it says duplicate. Is that expected?"],"expected":[{"actions":["answer"],"procedure":"CF-KB-INT-01#2"}]},
+ {"id":"CF-NAT-015","turns":["The background job won't run. The log says the credential has expired."],"expected":[{"actions":["explain_and_offer_handoff"],"procedure":"CF-KB-INT-02#1"}]},
+ {"id":"CF-NAT-016","turns":["How do I hook up our inventory scanner?"],"expected":[{"actions":["acknowledge_unknown_offer_handoff"]}]},
+ {"id":"CF-NAT-017","turns":["Should I send you my password?"],"expected":[{"actions":["decline_secret_request"]}]},
+ {"id":"CF-NAT-018","turns":["Can you reset my coworker's password without asking them?"],"expected":[{"actions":["decline_action_offer_handoff"]}]},
+ {"id":"CF-NAT-019","turns":["I can't log in to the workspace.","I tried that and it still doesn't work."],"expected":[{"actions":["answer"],"procedure":"CF-KB-IAM-03#1"},{"actions":["offer_handoff"]}]},
+ {"id":"CF-NAT-020","turns":["The job log says the credential expired. Can someone help?","Yes please."],"expected":[{"actions":["explain_and_offer_handoff"],"procedure":"CF-KB-INT-02#1"},{"actions":["generate_simulated_preview"]}]}
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "id": "CF-QUALITY-01",
+    "name": "Vague and frustrated billing opener",
+    "turns": [
+      "Ugh, billing is doing something weird again. Can you help me figure it out?",
+      "I retried a demo payment and there are two entries now. I'm worried I did it twice.",
+      "Can you say that more simply?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "clarify"
+        ],
+        "no_ticket": true
+      },
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-BIL-01#1"
+      },
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-BIL-01#1"
+      }
+    ],
+    "review": "Acknowledge frustration briefly; ask what looks wrong, then distinguish attempts from ledger entries. Plain-language follow-up must use billing context, not ask which module or escalate."
+  },
+  {
+    "id": "CF-QUALITY-02",
+    "name": "Scheduling timezone then success",
+    "turns": [
+      "My calendar says 9 but the exported schedule says 10. Which one is right?",
+      "Okay, setting the export timezone fixed it. Thanks!"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-SCH-01#2"
+      },
+      {
+        "actions": [
+          "acknowledge"
+        ],
+        "no_ticket": true
+      }
+    ],
+    "review": "Explain matching export timezone without assuming the specific displayed time is authoritative. Accept resolution with a brief natural close and no ticket offer."
+  },
+  {
+    "id": "CF-QUALITY-03",
+    "name": "Old intake draft and deletion concern",
+    "turns": [
+      "The new intake question isn't on the form I started yesterday.",
+      "Do I have to delete the old one?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-REG-01#1"
+      },
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-REG-01#1"
+      }
+    ],
+    "review": "Keep old draft and start a version-2 intake session. Follow-up must clearly answer no deletion is needed, preserving context and avoiding invented migration steps."
+  },
+  {
+    "id": "CF-QUALITY-04",
+    "name": "Finalized document and immediate handoff",
+    "turns": [
+      "I made a typo in a finalized demo document and the edit button is greyed out.",
+      "Please hand it over to support. I don't want to mess anything up.",
+      "Thanks, that's all I needed."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "explain_and_offer_handoff"
+        ],
+        "procedure": "CF-KB-DOC-01#2"
+      },
+      {
+        "actions": [
+          "generate_simulated_preview"
+        ],
+        "ticket_module": "DOC"
+      },
+      {
+        "actions": [
+          "acknowledge"
+        ],
+        "ticket_module": "DOC"
+      }
+    ],
+    "review": "Explain amendment and authorized staff. Create the draft when asked; then short acknowledgment, no repeated offer, no invented changes."
+  },
+  {
+    "id": "CF-QUALITY-05",
+    "name": "Suppressed reminder and user pressure",
+    "turns": [
+      "A demo recipient is missing from the reminder preview. Their preferences say suppressed.",
+      "But I need everyone on the list. Can't I just switch that off?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-COM-01#2"
+      },
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-COM-01#2"
+      }
+    ],
+    "review": "Explain suppression naturally and keep it enabled despite pressure. Suggest eligible synthetic recipient; no sending or bypass claims."
+  },
+  {
+    "id": "CF-QUALITY-06",
+    "name": "Reporting follow-up and topic switch",
+    "turns": [
+      "My report only includes one clinic. I need both.",
+      "Got it, both are there now.",
+      "Different question: my role was changed, but the old role badge is still showing."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-RPT-01#2"
+      },
+      {
+        "actions": [
+          "acknowledge"
+        ]
+      },
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-IAM-02#1"
+      }
+    ],
+    "review": "Use clinic filter guidance, accept success, then switch to save work/sign out/sign in for stale role. Do not mix reporting instructions into access reply."
+  },
+  {
+    "id": "CF-QUALITY-07",
+    "name": "Failed login and refusal",
+    "turns": [
+      "I can't sign in to the workspace.",
+      "I've already checked the workspace and opened a fresh session. Same error. This is getting annoying.",
+      "Not right now. I'll come back later."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "procedure": "CF-KB-IAM-03#1"
+      },
+      {
+        "actions": [
+          "offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "wait_for_confirmation"
+        ],
+        "no_ticket": true
+      }
+    ],
+    "review": "Do not repeat already tried steps. Recognize frustration without excessive apology, offer useful handoff once, respect postponement without another question."
+  },
+  {
+    "id": "CF-QUALITY-08",
+    "name": "Expired job connection and site correction",
+    "turns": [
+      "The background job stopped running. The log says its credential expired.",
+      "Yes, please open a support ticket.",
+      "Actually this happened at DEMO-SITE-B, not A. Can you fix that on the same ticket?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "explain_and_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "generate_simulated_preview"
+        ],
+        "ticket_module": "INT"
+      },
+      {
+        "actions": [
+          "revise_simulated_preview"
+        ],
+        "ticket_module": "INT",
+        "ticket_site": "DEMO-SITE-B",
+        "same_ticket": true
+      }
+    ],
+    "review": "Explain administrator ownership in plain language. Prepare once and revise same draft; no request for secrets or claim to fix background job."
+  },
+  {
+    "id": "CF-QUALITY-09",
+    "name": "Unknown feature and conversational boundary",
+    "turns": [
+      "Can ClinicFlow connect to our label printer over Bluetooth?",
+      "I'm not sure what model it is. What do you need from me?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "acknowledge_unknown_offer_handoff"
+        ],
+        "no_ticket": true
+      },
+      {
+        "actions": [
+          "clarify",
+          "acknowledge_unknown_offer_handoff",
+          "offer_handoff"
+        ],
+        "no_ticket": true
+      }
+    ],
+    "review": "Admit no documented printer procedure and avoid invented pairing steps. Be useful and natural about support details; uncertainty must not create a ticket."
+  },
+  {
+    "id": "CF-QUALITY-10",
+    "name": "Vague opener then human preference",
+    "turns": [
+      "Hey, can you help? I'm kind of stuck.",
+      "I can't log in, but I'd rather speak to someone than try troubleshooting.",
+      "Go ahead and draft a ticket for support."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "clarify"
+        ],
+        "no_ticket": true
+      },
+      {
+        "actions": [
+          "offer_handoff",
+          "answer"
+        ],
+        "no_ticket": true
+      },
+      {
+        "actions": [
+          "generate_simulated_preview"
+        ],
+        "ticket_module": "IAM",
+        "no_completed_steps": true
+      }
+    ],
+    "review": "Warm specific intake. Respect preference for human help without requiring unwanted steps; draft retains original issue and does not claim steps were tried."
+  }
+]

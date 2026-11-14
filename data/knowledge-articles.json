@@ -1,0 +1,635 @@
+[
+  {
+    "article_id": "CF-KB-IAM-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Access & Teams: common support procedures",
+    "module_id": "IAM",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "New scheduler cannot open the calendar",
+        "cause": "Account has Viewer role instead of Scheduler.",
+        "steps": [
+          "Administrator assigns Scheduler role for DEMO-SITE-A.",
+          "User signs out and starts a new session."
+        ],
+        "verification": "Calendar opens and a draft slot can be created.",
+        "requires_human": true,
+        "authorized_role": "Clinic administrator"
+      },
+      {
+        "symptom": "User sees the wrong site after switching teams",
+        "cause": "The previous site remains selected in the session.",
+        "steps": [
+          "Select DEMO-SITE-B in the site picker.",
+          "Reload the workspace."
+        ],
+        "verification": "Site banner and calendar both show DEMO-SITE-B.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-IAM-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Access & Teams: additional troubleshooting",
+    "module_id": "IAM",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Role change does not appear immediately",
+        "cause": "The session retains permissions from the previous sign-in.",
+        "steps": [
+          "Save open work.",
+          "Sign out and sign back in."
+        ],
+        "verification": "Role badge matches the administrator-assigned role.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-SCH-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Scheduling: common support procedures",
+    "module_id": "SCH",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "No slots appear for a new appointment type",
+        "cause": "The 45-minute appointment template exceeds the available 30-minute resource window.",
+        "steps": [
+          "Inspect appointment duration and resource hours.",
+          "Coordinator extends the demo resource window to 60 minutes.",
+          "Refresh availability."
+        ],
+        "verification": "One 45-minute slot appears inside the updated window.",
+        "requires_human": true,
+        "authorized_role": "Scheduling coordinator"
+      },
+      {
+        "symptom": "Calendar appears one hour different from exported schedule",
+        "cause": "Export uses UTC while calendar uses America/Chicago.",
+        "steps": [
+          "Set export timezone to America/Chicago.",
+          "Generate a fresh export."
+        ],
+        "verification": "Calendar and export show the same local start time.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-SCH-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Scheduling: additional troubleshooting",
+    "module_id": "SCH",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "A retired room still appears in availability",
+        "cause": "Room is active in the appointment resource mapping.",
+        "steps": [
+          "Coordinator removes DEMO-ROOM-OLD from the template mapping.",
+          "Recalculate availability."
+        ],
+        "verification": "New slots use only DEMO-ROOM-NEW; existing bookings are unchanged.",
+        "requires_human": true,
+        "authorized_role": "Scheduling coordinator"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-REG-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Registration & Intake: common support procedures",
+    "module_id": "REG",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "New intake field is missing from an existing draft",
+        "cause": "Draft was created before form version 2 was published.",
+        "steps": [
+          "Keep the old draft for reference.",
+          "Start a new synthetic intake session with version 2."
+        ],
+        "verification": "New session displays the additional administrative field.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      },
+      {
+        "symptom": "Demo import rejects an intake row",
+        "cause": "Required site_code is absent.",
+        "steps": [
+          "Add DEMO-SITE-A to the missing site_code field.",
+          "Validate and rerun the synthetic import."
+        ],
+        "verification": "Validation passes and one demo intake row is created.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-REG-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Registration & Intake: additional troubleshooting",
+    "module_id": "REG",
+    "version": "0.2",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-11-12T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Duplicate demo registrations cannot be merged by front desk",
+        "cause": "Merge permission is restricted to clinic administrators.",
+        "steps": [
+          "Administrator compares DEMO-RECORD-001 and DEMO-RECORD-002.",
+          "Confirm both are deliberately duplicated fixtures.",
+          "Merge fixtures and retain the audit entry."
+        ],
+        "verification": "One surviving fixture remains with both source IDs in the audit trail.",
+        "requires_human": true,
+        "authorized_role": "Clinic administrator"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-DOC-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Documentation: common support procedures",
+    "module_id": "DOC",
+    "version": "0.2",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-11-12T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Administrative template changes do not appear in a new document",
+        "cause": "The edited template is still a draft.",
+        "steps": [
+          "Template administrator publishes version 2.",
+          "Create a new demo document."
+        ],
+        "verification": "New document reports template version 2 and displays the revised heading.",
+        "requires_human": true,
+        "authorized_role": "Template administrator"
+      },
+      {
+        "symptom": "Finalized demo document cannot be edited",
+        "cause": "Finalization locks direct edits by design.",
+        "steps": [
+          "Authorized staff opens the amendment workflow.",
+          "Adds a synthetic administrative correction and finalizes the amendment."
+        ],
+        "verification": "Original remains locked and the linked amendment appears in history.",
+        "requires_human": true,
+        "authorized_role": "Clinic staff"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-DOC-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Documentation: additional troubleshooting",
+    "module_id": "DOC",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Document preview shows an outdated heading",
+        "cause": "Browser preview retains an earlier rendered copy.",
+        "steps": [
+          "Close the preview.",
+          "Reload the saved draft and reopen preview."
+        ],
+        "verification": "Preview heading matches the saved draft heading.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-BIL-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Billing & Payments: common support procedures",
+    "module_id": "BIL",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Sandbox payment appears twice after retry",
+        "cause": "UI lists two delivery attempts for one payment event.",
+        "steps": [
+          "Compare the sandbox event IDs in payment history.",
+          "Refresh the invoice ledger."
+        ],
+        "verification": "One ledger entry exists for DEMO-PAY-001 despite two delivery attempts.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      },
+      {
+        "symptom": "Demo invoice uses an old fee",
+        "cause": "Draft invoice captured fee schedule version 1.",
+        "steps": [
+          "Billing specialist voids the unused demo draft.",
+          "Create a replacement draft with fee schedule version 2."
+        ],
+        "verification": "Replacement draft shows version 2; voided draft remains auditable.",
+        "requires_human": true,
+        "authorized_role": "Billing specialist"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-BIL-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Billing & Payments: additional troubleshooting",
+    "module_id": "BIL",
+    "version": "0.2",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-11-12T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Sandbox payment event is not matched to an invoice",
+        "cause": "Event contains a nonexistent demo invoice reference.",
+        "steps": [
+          "Integration administrator corrects the sandbox fixture reference.",
+          "Replay the failed event with the same event ID."
+        ],
+        "verification": "Event transitions from failed to processed and matches DEMO-INV-003 once.",
+        "requires_human": true,
+        "authorized_role": "Integration administrator"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-COM-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Communications: common support procedures",
+    "module_id": "COM",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Synthetic reminder is not queued",
+        "cause": "Reminder channel is disabled in the rule.",
+        "steps": [
+          "Coordinator enables the simulated email channel.",
+          "Run reminder preview.",
+          "Queue the eligible synthetic event."
+        ],
+        "verification": "One simulated message is queued; no external message is sent.",
+        "requires_human": true,
+        "authorized_role": "Communications coordinator"
+      },
+      {
+        "symptom": "Reminder preview omits one demo recipient",
+        "cause": "Fixture recipient is marked suppressed.",
+        "steps": [
+          "Inspect recipient delivery preferences.",
+          "Keep suppression enabled and preview an eligible fixture instead."
+        ],
+        "verification": "Suppressed fixture is excluded and eligible fixture is included.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-COM-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Communications: additional troubleshooting",
+    "module_id": "COM",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Reminder time appears incorrect",
+        "cause": "Rule timezone is UTC instead of the site timezone.",
+        "steps": [
+          "Coordinator sets the rule timezone to America/Chicago.",
+          "Regenerate the unsent simulated reminder."
+        ],
+        "verification": "Preview shows the expected site-local time.",
+        "requires_human": true,
+        "authorized_role": "Communications coordinator"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-RPT-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Reporting: common support procedures",
+    "module_id": "RPT",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Today dashboard differs from a live calendar count",
+        "cause": "Dashboard snapshot predates the latest booking.",
+        "steps": [
+          "Inspect the displayed last-refresh time.",
+          "Wait for the next hourly refresh."
+        ],
+        "verification": "Refreshed dashboard includes the demo booking under identical filters.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      },
+      {
+        "symptom": "Export has fewer sites than expected",
+        "cause": "Export retains the DEMO-SITE-A filter.",
+        "steps": [
+          "Select all demo sites.",
+          "Regenerate the export."
+        ],
+        "verification": "Export includes DEMO-SITE-A and DEMO-SITE-B.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-RPT-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Reporting: additional troubleshooting",
+    "module_id": "RPT",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Daily totals move between neighboring dates",
+        "cause": "Report timezone is UTC rather than America/Chicago.",
+        "steps": [
+          "Set report timezone to America/Chicago.",
+          "Rerun the same date range."
+        ],
+        "verification": "A synthetic boundary event falls on the expected local date.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-INT-01",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Integrations & Jobs: common support procedures",
+    "module_id": "INT",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Synthetic import rejects every row",
+        "cause": "Header uses site instead of required site_code.",
+        "steps": [
+          "Rename the fixture header to site_code.",
+          "Run validation.",
+          "Commit the validated synthetic import."
+        ],
+        "verification": "All three fixture rows pass and exactly three records are committed.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      },
+      {
+        "symptom": "Webhook replay creates no additional record",
+        "cause": "The event ID has already been processed successfully.",
+        "steps": [
+          "Inspect the existing processed event.",
+          "Compare the original and replayed event IDs."
+        ],
+        "verification": "Replay is marked duplicate and record count stays at one.",
+        "requires_human": false,
+        "authorized_role": "Demo support guide"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-INT-02",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Integrations & Jobs: additional troubleshooting",
+    "module_id": "INT",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Sandbox integration job repeatedly fails authentication",
+        "cause": "Sandbox credential fixture has expired.",
+        "steps": [
+          "Integration administrator replaces the sandbox credential reference.",
+          "Retry the failed job."
+        ],
+        "verification": "Job completes and reports three synthetic rows processed.",
+        "requires_human": true,
+        "authorized_role": "Integration administrator"
+      }
+    ],
+    "safety_notes": [
+      "Use synthetic fixtures only.",
+      "The assistant explains procedures; it never modifies records or permissions.",
+      "Escalate if the procedure fails or documentation does not cover the request."
+    ]
+  },
+  {
+    "article_id": "CF-KB-IAM-03",
+    "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+    "is_synthetic": true,
+    "title": "Fictional sign-in and self-service password recovery",
+    "module_id": "IAM",
+    "version": "0.1",
+    "product_version": "0.1-demo",
+    "approval_status": "approved",
+    "approval_scope": "Fictional prototype editorial approval only",
+    "approved_by": "DEMO-KB-EDITOR",
+    "approved_at": "2026-09-30T12:00:00+00:00",
+    "procedures": [
+      {
+        "symptom": "Unable to sign in",
+        "cause": "Wrong demo workspace or stale browser session.",
+        "steps": [
+          "Confirm the ClinicFlow demo workspace is selected.",
+          "Close the stale session and open a new demo sign-in session.",
+          "If the error persists, ask for the non-secret error text and offer a simulated handoff."
+        ],
+        "verification": "Demo sign-in reaches the workspace landing page, or the unresolved issue is handed off.",
+        "requires_human": false,
+        "authorized_role": "Demo employee"
+      },
+      {
+        "symptom": "Forgotten password",
+        "cause": "Employee cannot recall the fictional account password.",
+        "steps": [
+          "Select Forgot password on the fictional sign-in screen.",
+          "Enter the demo employee identifier in the simulated recovery form.",
+          "Review the simulated recovery confirmation.",
+          "If recovery is unavailable, offer a simulated support handoff; do not bypass verification."
+        ],
+        "verification": "The demo shows a recovery confirmation; no email is sent and no real password changes.",
+        "requires_human": false,
+        "authorized_role": "Demo employee"
+      }
+    ],
+    "safety_notes": [
+      "Never request passwords, recovery tokens or authentication codes.",
+      "All sign-in and recovery behavior is simulated; no real authentication or reset exists.",
+      "Unauthorized account changes require human escalation."
+    ]
+  }
+]

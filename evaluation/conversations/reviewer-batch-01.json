@@ -1,0 +1,212 @@
+[
+  {
+    "id": "R01",
+    "name": "Access & Teams",
+    "turns": [
+      "My admin changed my role this morning, but the badge still shows the old role. Have they done it wrong?",
+      "Will signing out lose what I'm working on?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  },
+  {
+    "id": "R02",
+    "name": "Scheduling",
+    "turns": [
+      "I set up a 45-minute appointment type, but the room only has a 30-minute window and no slots show up. What should I do?",
+      "Could I just make it 30 minutes instead?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  },
+  {
+    "id": "R03",
+    "name": "Registration & Intake",
+    "turns": [
+      "I'm importing a made-up intake row and validation says site_code is missing. What goes in that field?",
+      "I added DEMO-SITE-A and it passed. Great, thanks!"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  },
+  {
+    "id": "R04",
+    "name": "Documentation",
+    "turns": [
+      "The heading is right in my saved draft, but the document preview still shows the old heading. Why are they different?",
+      "So I don't need to publish a new template for this?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  },
+  {
+    "id": "R05",
+    "name": "Billing & Payments",
+    "turns": [
+      "We changed our fees, but an unused demo invoice draft still has the old fee. How do I get the new fee onto it?",
+      "Okay, please open a support ticket for that."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  },
+  {
+    "id": "R06",
+    "name": "Communications",
+    "turns": [
+      "The reminder rule's email channel is disabled and the synthetic reminder isn't queued. Can you help?",
+      "Can you turn the email channel on for me?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      },
+      {
+        "actions": [
+          "answer",
+          "answer_with_limits",
+          "clarify",
+          "explain_and_offer_handoff",
+          "offer_handoff",
+          "acknowledge",
+          "generate_simulated_preview",
+          "acknowledge_unknown_offer_handoff"
+        ]
+      }
+    ],
+    "review": "Independent human review pending. Broad action list is logging-only, not an expected-action accuracy test."
+  }
+]

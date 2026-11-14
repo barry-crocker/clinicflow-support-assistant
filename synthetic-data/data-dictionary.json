@@ -1,0 +1,248 @@
+{
+  "fictional_label": "FICTIONAL — SYNTHETIC DEMO DATA — NO REAL CLINIC OR PATIENT DATA",
+  "format": "tickets.json is an array; tickets.jsonl contains one ticket object per line.",
+  "fields": {
+    "ticket_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "ticket id"
+    },
+    "fictional_label": {
+      "type": "string",
+      "nullable": false,
+      "description": "fictional label"
+    },
+    "is_synthetic": {
+      "type": "boolean",
+      "nullable": false,
+      "description": "is synthetic"
+    },
+    "dataset_version": {
+      "type": "string",
+      "nullable": false,
+      "description": "dataset version"
+    },
+    "module_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "module id"
+    },
+    "module_name": {
+      "type": "string",
+      "nullable": false,
+      "description": "module name"
+    },
+    "subject": {
+      "type": "string",
+      "nullable": false,
+      "description": "subject"
+    },
+    "description": {
+      "type": "string",
+      "nullable": false,
+      "description": "description"
+    },
+    "tenant_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "tenant id"
+    },
+    "site_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "site id"
+    },
+    "product_version": {
+      "type": "string",
+      "nullable": false,
+      "description": "product version"
+    },
+    "environment": {
+      "type": "string",
+      "nullable": false,
+      "description": "environment"
+    },
+    "requester_role": {
+      "type": "string",
+      "nullable": false,
+      "description": "requester role"
+    },
+    "channel": {
+      "type": "string",
+      "nullable": false,
+      "description": "channel"
+    },
+    "status": {
+      "type": "string",
+      "nullable": false,
+      "description": "status"
+    },
+    "priority": {
+      "type": "string",
+      "nullable": false,
+      "description": "priority"
+    },
+    "category": {
+      "type": "string",
+      "nullable": false,
+      "description": "category"
+    },
+    "opened_at": {
+      "type": "string",
+      "nullable": false,
+      "description": "opened at"
+    },
+    "resolved_at": {
+      "type": "string",
+      "nullable": false,
+      "description": "resolved at"
+    },
+    "symptoms": {
+      "type": "array",
+      "nullable": false,
+      "description": "symptoms"
+    },
+    "root_cause": {
+      "type": "string",
+      "nullable": false,
+      "description": "root cause"
+    },
+    "resolution_steps": {
+      "type": "array",
+      "nullable": false,
+      "description": "resolution steps"
+    },
+    "verification": {
+      "type": "string",
+      "nullable": false,
+      "description": "verification"
+    },
+    "resolution_summary": {
+      "type": "string",
+      "nullable": false,
+      "description": "resolution summary"
+    },
+    "handling": {
+      "type": "string",
+      "nullable": false,
+      "description": "handling"
+    },
+    "resolver_role": {
+      "type": "string",
+      "nullable": false,
+      "description": "resolver role"
+    },
+    "escalation_required": {
+      "type": "boolean",
+      "nullable": false,
+      "description": "escalation required"
+    },
+    "escalation_reason": {
+      "type": "string",
+      "nullable": true,
+      "description": "escalation reason"
+    },
+    "handoff_summary": {
+      "type": "string",
+      "nullable": true,
+      "description": "handoff summary"
+    },
+    "halo_integration_status": {
+      "type": "string",
+      "nullable": false,
+      "description": "halo integration status"
+    },
+    "related_ticket_ids": {
+      "type": "array",
+      "nullable": false,
+      "description": "related ticket ids"
+    },
+    "tags": {
+      "type": "array",
+      "nullable": false,
+      "description": "tags"
+    },
+    "knowledge_candidate": {
+      "type": "boolean",
+      "nullable": false,
+      "description": "knowledge candidate"
+    },
+    "employee_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Fictional employee fixture identifier; no real identity."
+    },
+    "knowledge_article_ids": {
+      "type": "array",
+      "nullable": false,
+      "description": "References to approved articles; these govern answers."
+    },
+    "troubleshooting_history": {
+      "type": "array",
+      "nullable": false,
+      "description": "Ordered historical actor/action/outcome entries."
+    },
+    "resolution_quality": {
+      "type": "string",
+      "nullable": false,
+      "description": "complete, incomplete or conflicting; status alone is not evidence of quality."
+    },
+    "authoritative_for_answers": {
+      "type": "boolean",
+      "nullable": false,
+      "description": "Always false for raw tickets."
+    },
+    "quality_notes": {
+      "type": "string",
+      "nullable": false,
+      "description": "Explains limits of the historical evidence."
+    },
+    "issue_family_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Seed issue identifier for grouping related examples and preventing train/test leakage."
+    },
+    "source_seed_ticket_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Original ticket used to author this variant; null for the first batch."
+    },
+    "variant_type": {
+      "type": "string",
+      "nullable": false,
+      "description": "seed, rephrased_question, guided_troubleshooting, repeat_incident, incomplete_history or conflicting_history."
+    }
+  },
+  "enums": {
+    "status": [
+      "resolved"
+    ],
+    "priority": [
+      "P3"
+    ],
+    "handling": [
+      "self_service",
+      "human_required"
+    ],
+    "module_id": [
+      "IAM",
+      "SCH",
+      "REG",
+      "DOC",
+      "BIL",
+      "COM",
+      "RPT",
+      "INT"
+    ],
+    "resolution_quality": [
+      "complete",
+      "incomplete",
+      "conflicting"
+    ]
+  },
+  "conventions": {
+    "timestamps": "ISO 8601 UTC; fictional October–November 2026 events",
+    "nulls": "No handoff needed, or no source seed for original examples.",
+    "related_ticket_ids": "References to related historical seed tickets"
+  }
+}

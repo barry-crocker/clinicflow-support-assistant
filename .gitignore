@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+results/
+.DS_Store
+*.log

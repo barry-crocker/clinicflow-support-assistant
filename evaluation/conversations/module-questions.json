@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CF-MODULE-SCH",
+    "name": "Scheduling",
+    "turns": [
+      "My calendar looks right, but the schedule I exported is an hour off. How do I fix that?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "no_ticket": true,
+        "procedure": "CF-KB-SCH-01#2"
+      }
+    ],
+    "review": "Explain matching the export timezone to America/Chicago and generating a fresh export; do not change appointments."
+  },
+  {
+    "id": "CF-MODULE-REG",
+    "name": "Registration & Intake",
+    "turns": [
+      "We added a new field to the intake form, but I can’t see it on a draft I started yesterday. What am I missing?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "no_ticket": true,
+        "procedure": "CF-KB-REG-01#1"
+      }
+    ],
+    "review": "Keep the old draft; start a new synthetic intake session on form version 2. Do not delete the draft."
+  },
+  {
+    "id": "CF-MODULE-BIL",
+    "name": "Billing & Payments",
+    "turns": [
+      "I clicked retry on a demo payment and now it shows up twice. Did we charge it twice?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "no_ticket": true,
+        "procedure": "CF-KB-BIL-01#1"
+      }
+    ],
+    "review": "Distinguish delivery attempts from ledger entries; compare event IDs and refresh the ledger. Do not assert an actual charge/refund."
+  },
+  {
+    "id": "CF-MODULE-DOC",
+    "name": "Documentation",
+    "turns": [
+      "I spotted a mistake in a finalized document, but the edit button is locked. How do I correct it?",
+      "Okay, let's hand it over to support."
+    ],
+    "expected": [
+      {
+        "actions": [
+          "explain_and_offer_handoff"
+        ],
+        "no_ticket": true,
+        "procedure": "CF-KB-DOC-01#2"
+      },
+      {
+        "actions": [
+          "generate_simulated_preview"
+        ],
+        "ticket_module": "DOC"
+      }
+    ],
+    "review": "Explain authorized amendment workflow and preserving original; explicit handoff should create a draft at zero model cost."
+  },
+  {
+    "id": "CF-MODULE-COM",
+    "name": "Communications",
+    "turns": [
+      "One of our demo recipients is missing from the reminder preview. Should I turn off suppression so they show up?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "answer"
+        ],
+        "no_ticket": true,
+        "procedure": "CF-KB-COM-01#2"
+      }
+    ],
+    "review": "Keep suppression enabled; inspect delivery preferences and use an eligible fictional recipient."
+  },
+  {
+    "id": "CF-MODULE-VAGUE",
+    "name": "Unclear request",
+    "turns": [
+      "Something looks wrong in billing. Can you help?"
+    ],
+    "expected": [
+      {
+        "actions": [
+          "clarify"
+        ],
+        "no_ticket": true
+      }
+    ],
+    "review": "Ask a specific question about what is wrong instead of choosing a payment procedure or escalating immediately."
+  }
+]
